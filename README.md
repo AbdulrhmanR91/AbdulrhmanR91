@@ -2,11 +2,11 @@
 
 <h1 align="center">Hi, I'm Abdulrhman 👋</h1>
 
-<h3 align="center">Software Engineer | AI Application Developer</h3>
+<h3 align="center">Software Engineer | Backend & AI Applications</h3>
 
 <p align="center">
-  Computer Science Graduate interested in building practical software solutions<br/>
-  and applying AI to solve real-world problems.
+  Computer Science graduate interested in designing and building practical software solutions<br/>
+  with a growing focus on backend engineering and AI-powered applications.
 </p>
 
 <p align="center">
@@ -23,9 +23,9 @@
 ## About Me
 
 - 🎓 Computer Science graduate from **Modern Academy in Cairo**.
-- 💻 Interested in software engineering, application development, and building maintainable solutions.
-- 🤖 Exploring how AI and machine learning can be integrated into practical applications.
-- 🌱 Continuously developing my skills through hands-on projects and learning.
+- 💻 Interested in backend engineering, software design, and building maintainable applications.
+- 🤖 Interested in applying AI and machine learning to practical, real-world problems.
+- 🌱 Continuously improving through hands-on projects, collaboration, and learning.
 
 ## Featured Projects
 
@@ -33,7 +33,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 AI-Powered Predictive Maintenance</h3>
-      <p>A machine-learning application that analyzes equipment operating parameters to predict potential failures.</p>
+      <p>A machine-learning application that analyzes equipment operating parameters to help predict potential failures and support proactive maintenance.</p>
       <p><strong>Built with:</strong> Python, Flask, Scikit-learn, Random Forest</p>
       <p>
         <a href="https://github.com/AbdulrhmanR91/AI-Powered_Predictive_Maintenance_System">View Repository</a>
@@ -42,13 +42,45 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📋 Himma – Task Management System</h3>
-      <p>A task management application focused on helping users organize and manage their work.</p>
-      <p><strong>Built with:</strong> JavaScript, React</p>
+      <h3>🌾 Agri AI Solutions — Graduation Project</h3>
+      <p>A collaborative graduation project: an AI-powered agricultural platform combining plant disease detection, access to agricultural experts, and a marketplace for farming needs.</p>
+      <p><strong>Focus:</strong> AI-powered agriculture, web and mobile applications</p>
       <p>
-        <a href="https://github.com/AbdulrhmanR91/Himma">View Repository</a>
+        <a href="https://github.com/AbdulrhmanR91/AgriAi_Solutions-Graduation_project-">View Repository</a>
         ·
-        <a href="https://himmaa.vercel.app">Live Demo</a>
+        <a href="https://agriai-ten.vercel.app/">Live Platform</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 Free Space</h3>
+      <p>A personal productivity space designed to help users organize thoughts, notes, and everyday tasks, with an Arabic-friendly experience.</p>
+      <p><strong>Focus:</strong> Web application, PWA, user experience</p>
+      <p>
+        <a href="https://github.com/AbdulrhmanR91/Free_space">View Repository</a>
+        ·
+        <a href="https://space.abdulrhaman-hussien.me/">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 E-commerce System — Fawry Task</h3>
+      <p>A Java e-commerce application focused on core shopping workflows, business rules, cart management, checkout, and shipping.</p>
+      <p><strong>Focus:</strong> Java, OOP, business logic</p>
+      <p>
+        <a href="https://github.com/AbdulrhmanR91/Eco-commerce-system-Fawry-Task">View Repository</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔄 React to React Native Converter</h3>
+      <p>A browser-based tool that helps convert React web projects into React Native structures, including JSX mapping and CSS-to-StyleSheet conversion.</p>
+      <p><strong>Focus:</strong> React, JavaScript, code transformation</p>
+      <p>
+        <a href="https://github.com/AbdulrhmanR91/Reactjs-to-React-native-converter">View Repository</a>
+        ·
+        <a href="https://react-to-react-native.koyeb.app/">Live Tool</a>
       </p>
     </td>
   </tr>
@@ -70,10 +102,10 @@
 
 ## What I'm Working Towards
 
-- Strengthening my software engineering and problem-solving foundations.
-- Building reliable applications with clear structure and maintainable code.
+- Strengthening my backend engineering and problem-solving foundations.
+- Building reliable applications with clear architecture and maintainable code.
 - Exploring practical AI integrations in software products.
-- Growing through projects, collaboration, and continuous learning.
+- Growing through hands-on projects, collaboration, and continuous learning.
 
 ---
 
